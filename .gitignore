@@ -1,0 +1,48 @@
+# ==========================================
+# .gitignore para Java y Apache NetBeans
+# ==========================================
+
+# Carpetas de compilación y distribución (Ant / Estándar)
+build/
+dist/
+
+# Carpetas de compilación (Maven y Gradle)
+target/
+.gradle/
+out/
+
+# Archivos compilados y empaquetados de Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Configuración privada de Apache NetBeans
+**/nbproject/private/
+**/nbproject/Makefile-*.mk
+**/nbproject/Package-*.bash
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Logs y reportes de errores de la JVM
+*.log
+hs_err_pid*
+replay_pid*
+
+# Variables de entorno y credenciales locales
+.env
+*.properties.local
+application-local.properties
+application-local.yml
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
